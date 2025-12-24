@@ -1,0 +1,7 @@
+
+### GET ALL ROLES
+GET http://localhost:3001/api/v1/roles
+
+
+### GET ROLES BY USERID
+GET http://localhost:3001/api/v1/roles/by-user/1

@@ -1,0 +1,39 @@
+### SEND MESSAGE TO SHOPS
+POST http://localhost:3001/api/v1/messages/send/to_shops
+Content-Type: application/json
+
+{
+    "shops": [1, 2, 3],
+    "subject": "message subject",
+    "messages": "Msg",
+    "userID": 1
+}
+
+### SEND MESSAGE TO OWNER
+POST http://localhost:3001/api/v1/messages/send/to_owner
+Content-Type: application/json
+
+{
+    "shopId": 4,
+    "subject": "From Shop",
+    "messages": "GGGGGG"
+}
+
+
+### DELETE MESSAGE
+DELETE  http://localhost:3001/api/v1/messages/3
+
+### GET MESSAGES FOR SHOP FROM SHOP (OWN MESSAGE)
+GET http://localhost:3001/api/v1/messages/for_shop/from_shop/4?page=0&pageSize=10
+
+
+### GET MESSAGES FOR SHOP FROM OWNER
+GET http://localhost:3001/api/v1/messages/for_shop/from_owner/1?page=0&pageSize=10
+
+
+### GET ALL MESSAGES FROM SHOPS
+GET http://localhost:3001/api/v1/messages/from_shops?page=0&pageSize=10
+
+
+### GET ALL MESSAGES FROM OWNER (OWN MESSAGE)
+GET http://localhost:3001/api/v1/messages/from_owner?page=0&pageSize=10

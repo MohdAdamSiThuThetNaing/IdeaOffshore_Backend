@@ -1,0 +1,4 @@
+### GET 
+GET http://localhost:3001/api/v1/balance/total_balance
+Authorization: bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6OTEsImlhdCI6MTY3NjQzNTkyNCwiZXhwIjoxNjc5MDI3OTI0fQ.-HlpG4HO6Mqx7KiVubKf56_Wso8bFqmEPqKySxGX3nc
+

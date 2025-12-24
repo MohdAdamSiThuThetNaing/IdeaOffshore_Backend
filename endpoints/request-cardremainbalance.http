@@ -1,0 +1,6 @@
+### GET 
+GET http://localhost:3001/api/v1/order/remainbalance?page=1
+
+### GET 
+GET http://localhost:3001/api/v1/order/remainbalance_filterbycardno?card_no=62=page=0
+Authorization: bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NjksImlhdCI6MTY3NDgwMTMwNSwiZXhwIjoxNjc3MzkzMzA1fQ.-wnu2YraabV4NKgzVW3bolj0Ex_JpgLRZ8yP14mj_E0
